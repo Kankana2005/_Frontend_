@@ -1,0 +1,80 @@
+body{
+    background-color:rgba(37, 150, 190);
+}
+h1{
+    color:white;
+
+}
+#p1{
+    color: tomato;
+}
+#p2{
+    color: rgb(102,222,255)
+}
+#p3{
+    color: #eff7fa;
+}
+
+#p4{
+    color:hsl(304, 86%, 23%);
+}
+#h1{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+#p5{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 1em;
+    font-weight: bold;
+    font-style: italic;
+}   
+
+/* borders in css */
+#border-h1{
+    /* border-style: solid;
+    border-width: 3px;
+    border-color: pink hsl(304, 86%, 23%) */
+
+    /* #short hand syntax */
+    border: 3px solid  hsl(304, 84%, 85%);
+    border-radius: 20px;
+}
+#para-h1{
+    border-bottom: 3px solid rgb(252, 190, 190);
+    border-top: 3px solid  rgb(252, 190, 190);
+    border-left: 3px dotted rgb(252, 190, 190);
+    border-right: 3px dotted rgb(196, 130, 130);
+
+    border-radius: 10px; 
+
+}
+
+/* text-shadow and box shadow in css */
+
+#sha{
+    text-shadow: 2px 2px 3px hsl(304, 64%, 48%), -2px -2px 3px hsl(20, 85%, 46%);
+}
+
+#box1{
+    width:100px;
+    height: 100px;
+    background-color: hsl(0, 0%, 100%);
+    box-shadow: 3px 3px 5px;
+}
+
+/* Margins in css = space around an element */
+body{
+    margin: 0px;
+}
+.box{
+    border: 5px solid;
+    font-size: 5em;
+    width: 250px;
+    height: 250px;
+    margin : auto
+
+}
+#box2{
+    background-color: red;
+    margin-top: 50px;   
+}
+
